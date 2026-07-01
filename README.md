@@ -50,7 +50,7 @@ Minimalism is a discipline about what you build. It is never an excuse to cut co
 
 ## Commands
 
-Three commands, mirroring ponytail's review, audit, and debt tooling.
+Two commands, mirroring ponytail's review and audit tooling.
 
 ### /turtleneck-review
 
@@ -59,10 +59,6 @@ Point it at a PRD or spec draft. It flags scope bloat, unvalidated assumptions, 
 ### /turtleneck-audit
 
 Point it at a roadmap or product area. It surfaces where you are over-building relative to the evidence you actually have. See [commands/turtleneck-audit.md](commands/turtleneck-audit.md).
-
-### /turtleneck-debt
-
-The analog of ponytail's tech-debt command. It finds product debt: features nobody uses, flows that should be sunset, complexity that has earned its removal. Dead code, but for product. See [commands/turtleneck-debt.md](commands/turtleneck-debt.md).
 
 ## Skills
 

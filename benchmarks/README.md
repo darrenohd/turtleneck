@@ -10,10 +10,6 @@ Run turtleneck-review over a sample of your team's PRDs and record, per doc:
 - Share of surviving features that carried a success metric and a kill criterion before review versus after.
 - Share of proposed features that died at rung 1 or 2 (no validated problem, or already solved).
 
-Run turtleneck-debt over your shipped feature set and record:
-
-- Removal candidates surfaced, and how many were confirmed once usage data was checked.
-
 ## Reporting honestly
 
 Report what you measured on your own docs, with the sample size, not a borrowed number. A useful result looks like: "across 12 PRDs, 38 percent of proposed scope items landed at rung 6 or below, meaning they did not need a build." That is a claim you can stand behind.
